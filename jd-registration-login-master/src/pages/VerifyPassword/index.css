@@ -1,0 +1,47 @@
+.img {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+.img img {
+  width: 100px;
+}
+.code {
+  display: flex;
+  margin: 20px 10px;
+  justify-content: space-around;
+  align-items: center;
+  border:2px solid rgb(243, 63, 63);
+   border-radius:20px;
+}
+
+.code-btn {
+  width: 80px;
+  height: 30px;
+  padding: 3px 15px;
+  font-size: 12px;
+  background-color: #ccc;
+  border: none;
+  outline: none;
+}
+
+.code-next {
+  margin-top: 40px;
+  border-radius: 22px;
+  margin-bottom: 30px;
+}
+
+.tip {
+  text-align: center;
+}
+
+.psw {
+  width: 100%;
+  border-radius:20px;
+}
+
+.eye{
+  font-size: 20px;
+}

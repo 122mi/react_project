@@ -1,0 +1,49 @@
+.card{
+  width: 500px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 20px auto;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.image{
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background-color: #f2f2f2;
+  margin-bottom: 10px;
+  object-fit: cover;
+}
+.name{
+  margin: 0;
+  color: #333;
+}
+.title{
+  margin: 5px 0;
+  color: #666;
+  font-weight: normal;
+}
+.description{
+  margin: 10px 0;
+  color: #888;
+  font-size: 0.9rem;
+}
+.github{
+  margin-top: 20px;
+}
+
+.github a{
+  display: inline-block;
+  margin: 0 5px;
+  color: #555;
+  text-align: center;
+  line-height: 30px;
+  text-decoration: color 0.3s;
+  font-size: 1.2rem;
+}
+.github a:hover{
+  color: blue;
+}

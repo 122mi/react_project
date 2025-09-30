@@ -1,0 +1,26 @@
+.country_top{
+position: fixed;
+top: 0;
+left: 0;
+right: 0;
+z-index: 999;
+}
+.country{
+    clear: both;
+    margin-top:45px;
+}
+.key_list {
+  display: flex;
+  flex-direction: column;
+  position: fixed;
+  right: 0;
+  top: 40px;
+  z-index: 99999;
+}
+
+.key_list a {
+ padding: 5px;
+}
+.am-list-body {
+  padding-right: 15px;
+}
